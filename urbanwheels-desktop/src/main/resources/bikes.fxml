@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="pt.ul.fc.css.urbanwheels.desktop.controllers.BikesController"
+      spacing="10" prefWidth="600" prefHeight="400"
+      style="-fx-padding: 10;">
+
+    <children>
+        <Label text="Lista de Bicicletas"
+               style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+        <TableView fx:id="bikesTable" prefHeight="350">
+            <columns>
+                <TableColumn fx:id="idColumn" text="ID" prefWidth="70"/>
+                <TableColumn fx:id="estadoColumn" text="Estado" prefWidth="150"/>
+                <TableColumn fx:id="estacaoColumn" text="Estação" prefWidth="150"/>
+            </columns>
+        </TableView>
+    </children>
+</VBox>

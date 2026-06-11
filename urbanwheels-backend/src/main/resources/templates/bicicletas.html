@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Bicicletas</title>
+</head>
+<body>
+
+<h2>Lista de Bicicletas</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Modelo</th>
+        <th>Estado</th>
+        <th>Estação</th>
+    </tr>
+
+    <tr th:each="b : ${bicicletas}">
+        <td th:text="${b.id}"></td>
+        <td th:text="${b.modelo}"></td>
+        <td th:text="${b.estado}"></td>
+        <td th:text="${b.estacaoAtual != null ? b.estacaoAtual.nome : '—'}"></td>
+    </tr>
+</table>
+
+</body>
+</html>

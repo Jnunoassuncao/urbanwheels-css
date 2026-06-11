@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: urbanwheels-postgres
+    environment:
+      POSTGRES_DB: urbanwheels
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - urbanwheels-postgres-data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  urbanwheels-postgres-data:

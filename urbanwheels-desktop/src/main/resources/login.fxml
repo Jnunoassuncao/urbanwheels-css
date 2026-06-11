@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="pt.ul.fc.css.urbanwheels.desktop.controllers.LoginController"
+      alignment="CENTER" spacing="15">
+
+    <padding>
+        <Insets top="40" bottom="40" left="40" right="40"/>
+    </padding>
+
+    <Label text="UrbanWheels - Login" style="-fx-font-size: 18;" />
+
+    <TextField fx:id="usernameField" promptText="Nome do utilizador"/>
+
+    <Button text="Login" onAction="#onLoginClicked"/>
+
+</VBox>

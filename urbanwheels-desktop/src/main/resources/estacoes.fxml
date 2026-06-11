@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="pt.ul.fc.css.urbanwheels.desktop.controllers.EstacoesController">
+
+    <center>
+        <TableView fx:id="tabelaEstacoes">
+            <columns>
+                <TableColumn text="ID" fx:id="colId" />
+                <TableColumn text="Nome" fx:id="colNome" />
+                <TableColumn text="Lat" fx:id="colLat" />
+                <TableColumn text="Lon" fx:id="colLon" />
+                <TableColumn text="Capacidade" fx:id="colCap" />
+                <TableColumn text="Bicicletas" fx:id="colBikes" />
+            </columns>
+        </TableView>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Estações</title>
+</head>
+<body>
+
+<h2>Lista de Estações</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Capacidade Máxima</th>
+        <th>Bicicletas Atuais</th>
+    </tr>
+
+    <tr th:each="e : ${estacoes}">
+        <td th:text="${e.id}"></td>
+        <td th:text="${e.nome}"></td>
+        <td th:text="${e.capacidadeMaxima}"></td>
+        <td th:text="${e.bicicletas.size()}"></td>
+    </tr>
+</table>
+
+</body>
+</html>
